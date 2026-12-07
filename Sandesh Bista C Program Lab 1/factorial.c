@@ -29,6 +29,6 @@ int main()
     {
         result = result * i;
     }
+        printf("\nThe factorial of the integer %d is: %d",num,result);
     }
-    printf("\nThe factorial of the integer %d is: %d",num,result);
 }
